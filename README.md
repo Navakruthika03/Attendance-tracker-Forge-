@@ -3,7 +3,7 @@
 
 **ForgeTrack** is a production-ready, decoupled full-stack ecosystem designed to modernize academic operations for **The Forge AI-ML Engineering Bootcamp**. By integrating **Generative AI** for legacy data ingestion, implementing strict **Role-Based Access Control (RBAC)**, and delivering a cyberpunk-inspired UI with full functional completeness, ForgeTrack transforms fragmented spreadsheets into a scalable, high-integrity data asset.
 
-🚀 **Live Environment:** [forge-track-eight.vercel.app](https://forge-track-eight.vercel.app) | 📊 **GitHub:** [Nishchal-Bhandari/ForgeTrack](https://github.com/Nishchal-Bhandari/ForgeTrack) | ✅ **Status:** Production Ready
+🚀 **Live Environment:** [forge-track-eight.vercel.app](https://forge-attendence.vercel.app/) | 📊 **GitHub:**(https://github.com/Navakruthika03/Attendance-tracker-Forge-.git) | ✅ **Status:** Production Ready
 
 ---
 
