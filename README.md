@@ -77,12 +77,12 @@ npm install && npm run dev:all
 
 ### 👤 Demo Credentials for Evaluation
 
-**Live Application:** https://forge-track-eight.vercel.app
+**Live Application:** https://forge-attendence.vercel.app/
 
 For evaluation and testing, use these pre-configured demo accounts:
 
 #### Mentor Account
-- **Email:** `mentor@forge.local`
+- **Email:** `mentor@forgetrack.com`
 - **Password:** `password123`
 - **Role:** Mentor (Full access to dashboards, student management, attendance, materials)
 
